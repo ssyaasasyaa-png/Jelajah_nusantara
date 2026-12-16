@@ -70,3 +70,21 @@ AJAX membutuhkan server lokal atau GitHub Pages; jangan membuka HTML langsung me
 
 ## Catatan
 Harga tiket dan informasi fasilitas merupakan data contoh untuk keperluan demonstrasi tugas, bukan harga resmi terbaru. Data pemesanan dan destinasi tambahan disimpan pada browser menggunakan LocalStorage, bukan database server. Foto destinasi berada di folder `assets/` dan alamat gambarnya sudah disesuaikan pada `destinasi.json`.
+
+## Screenshot
+**Halaman Beranda** :
+<img width="959" height="480" alt="image" src="https://github.com/user-attachments/assets/e30f6953-8797-4b4a-a06e-cc2c5e3c92a3" />
+
+**Destinasi Wisata** :
+<img width="959" height="481" alt="image" src="https://github.com/user-attachments/assets/c1aeb11f-a5b7-4c89-ba4e-e8c238147c7b" />
+
+**Info Wisata** :
+<img width="959" height="446" alt="image" src="https://github.com/user-attachments/assets/b587776e-c9ff-4583-abfc-a8305a483c15" />
+
+**Rencana Kunjungan** :
+<img width="959" height="476" alt="image" src="https://github.com/user-attachments/assets/c2593c65-d9e2-4238-a602-266e655f87cf" />
+
+
+
+
+
