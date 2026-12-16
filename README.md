@@ -66,7 +66,7 @@ AJAX membutuhkan server lokal atau GitHub Pages; jangan membuka HTML langsung me
 ## Tautan
 - **Repository GitHub:** https://github.com/ssyaasasyaa-png/Jelajah_nusantara/tree/main
 - **Website GitHub Pages:** https://ssyaasasyaa-png.github.io/Jelajah_nusantara/
-- **Video Tutorial:** 
+- **Video Tutorial:** https://drive.google.com/drive/folders/10Lg0ShZwh_vUr3zBWbARBb6-AVhdoxV-?usp=sharing
 
 ## Catatan
 Harga tiket dan informasi fasilitas merupakan data contoh untuk keperluan demonstrasi tugas, bukan harga resmi terbaru. Data pemesanan dan destinasi tambahan disimpan pada browser menggunakan LocalStorage, bukan database server. Foto destinasi berada di folder `assets/` dan alamat gambarnya sudah disesuaikan pada `destinasi.json`.
