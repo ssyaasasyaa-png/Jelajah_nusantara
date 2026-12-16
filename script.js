@@ -1,5 +1,5 @@
 /* Jelajah Nusantara - JavaScript, DOM, Event Handling, jQuery, AJAX */
-const STORAGE_DESTINATIONS = "jn_destinations_v3";
+const STORAGE_DESTINATIONS = "jn_destinations_v4";
 const STORAGE_PLANS = "jn_plans_v3";
 
 let destinations = [];
@@ -37,7 +37,7 @@ function renderDestinations() {
     });
     $image.on("error", function () {
       // Fallback lokal jika sebuah file gambar tidak ditemukan.
-      $(this).off("error").attr("src", "assets/bali.jpg");
+      $(this).off("error").attr("src", "bali.jpg");
     });
 
     $imageWrap.append($image);
