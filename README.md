@@ -64,8 +64,8 @@ AJAX membutuhkan server lokal atau GitHub Pages; jangan membuka HTML langsung me
 7. Uji tampilan melalui laptop dan smartphone.
 
 ## Tautan
-- **Repository GitHub:** Isi dengan tautan repository project.
-- **Website GitHub Pages:** Isi setelah dipublikasikan.
+- **Repository GitHub:** 
+- **Website GitHub Pages:** https://ssyaasasyaa-png.github.io/Jelajah_nusantara/
 - **Video Tutorial:** Isi dengan tautan video tutorial UAS.
 
 ## Catatan
